@@ -19,7 +19,7 @@ Functions</h2></td></tr>
 <p>The declarations for the <a class="el" href="functions_ni_8cpp.html" title="Implementation file for communicating with the National instrument Data Acquisition Device...">functionsNi.cpp</a></p>
 <dl class="section date"><dt>Date</dt><dd>July 2017</dd></dl>
 <dl class="section version"><dt>Version</dt><dd>0.1</dd></dl>
-<dl class="section author"><dt>Author</dt><dd>Mahyar Abdeetedal, <a href="#" onclick="location.href='mai'+'lto:'+'mah'+'ya'+'r.e'+'te'+'dal'+'@i'+'clo'+'ud'+'.co'+'m'; return false;">mahya<span style="display: none;">.nosp@m.</span>r.et<span style="display: none;">.nosp@m.</span>edal@<span style="display: none;">.nosp@m.</span>iclo<span style="display: none;">.nosp@m.</span>ud.co<span style="display: none;">.nosp@m.</span>m</a> <br />
+<dl class="section author"><dt>Author</dt><dd>Mahyar Abdeetedal, <a href='mailto:mahyar.etedal@icloud.com'>mahyar.etedal@icloud.com</a> <br />
  </dd></dl>
 <dl class="section copyright"><dt>Copyright</dt><dd>Copyright (C) 2016 - 2017 Mahyar Abdeetedal <br />
 <br />
