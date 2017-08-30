@@ -80,7 +80,7 @@ rot = eeRot*invToolRot;.  <a href="#a33c3036872ed9c97f8d254bc72e3dfd3">More...</
 <p>The declarations here are for the functions.cpp</p>
 <dl class="section date"><dt>Date</dt><dd>July 2017</dd></dl>
 <dl class="section version"><dt>Version</dt><dd>0.1</dd></dl>
-<dl class="section author"><dt>Author</dt><dd>Mahyar Abdeetedal, <a href="#" onclick="location.href='mai'+'lto:'+'mah'+'ya'+'r.e'+'te'+'dal'+'@i'+'clo'+'ud'+'.co'+'m'; return false;">mahya<span style="display: none;">.nosp@m.</span>r.et<span style="display: none;">.nosp@m.</span>edal@<span style="display: none;">.nosp@m.</span>iclo<span style="display: none;">.nosp@m.</span>ud.co<span style="display: none;">.nosp@m.</span>m</a> <br />
+<dl class="section author"><dt>Author</dt><dd>Mahyar Abdeetedal, <a href='mailto:mahyar.etedal@icloud.com'>mahyar.etedal@icloud.com</a> <br />
  </dd></dl>
 <dl class="section copyright"><dt>Copyright</dt><dd>Copyright (C) 2016 - 2017 Mahyar Abdeetedal <br />
 <br />
