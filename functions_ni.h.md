@@ -5,12 +5,12 @@
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ae63e6bd65901d0f5a72ba16a6f7da039"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="functions_ni_8h.html#ae63e6bd65901d0f5a72ba16a6f7da039">stratNi</a> (System::ComponentModel::BackgroundWorker^ workerNi, <a class="el" href="structni_vec.html">niVec</a> &amp;recVec, <a class="el" href="structni_vec.html">niVec</a> &amp;command, TaskHandle &amp;tsk, float *feedbackForce, float *NiPID, bool &amp;trajFlag)</td></tr>
+<tr class="memitem:ae63e6bd65901d0f5a72ba16a6f7da039"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae63e6bd65901d0f5a72ba16a6f7da039">stratNi</a> (System::ComponentModel::BackgroundWorker^ workerNi, <a class="el" href="structni_vec.html">niVec</a> &amp;recVec, <a class="el" href="structni_vec.html">niVec</a> &amp;command, TaskHandle &amp;tsk, float *feedbackForce, float *NiPID, bool &amp;trajFlag)</td></tr>
 <tr class="memdesc:ae63e6bd65901d0f5a72ba16a6f7da039"><td class="mdescLeft">&#160;</td><td class="mdescRight">This method is the constant running of the following cycle:<br />
 -reading the values<br />
 .  <a href="#ae63e6bd65901d0f5a72ba16a6f7da039">More...</a><br /></td></tr>
 <tr class="separator:ae63e6bd65901d0f5a72ba16a6f7da039"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae49eaf0c352f7b10254850cc26914c2b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="functions_ni_8h.html#ae49eaf0c352f7b10254850cc26914c2b">kill</a> (TaskHandle &amp;tsk)</td></tr>
+<tr class="memitem:ae49eaf0c352f7b10254850cc26914c2b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae49eaf0c352f7b10254850cc26914c2b">kill</a> (TaskHandle &amp;tsk)</td></tr>
 <tr class="memdesc:ae49eaf0c352f7b10254850cc26914c2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">This method stops NI DAQ Real-Time Task.  <a href="#ae49eaf0c352f7b10254850cc26914c2b">More...</a><br /></td></tr>
 <tr class="separator:ae49eaf0c352f7b10254850cc26914c2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
