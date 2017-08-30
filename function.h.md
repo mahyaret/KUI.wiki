@@ -84,15 +84,15 @@ rot = eeRot*invToolRot;.  <a href="#a33c3036872ed9c97f8d254bc72e3dfd3">More...</
  </dd></dl>
 <dl class="section copyright"><dt>Copyright</dt><dd>Copyright (C) 2016 - 2017 Mahyar Abdeetedal <br />
 <br />
-<b>GNU Lesser General Public License</b> <br />
+<b>GNU General Public License</b> <br />
 <br />
 This file is part of the KUKA-UI. <br />
 <br />
-The KUKA-UI is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. <br />
+The KUKA-UI is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. <br />
 <br />
-The KUKA-UI is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details. <br />
+The KUKA-UI is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details. <br />
 <br />
-You should have received a copy of the GNU Lesser General Public License along with the KUKA-UI. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>. </dd></dl>
+You should have received a copy of the GNU General Public License along with the KUKA-UI. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>. </dd></dl>
 </div><h2 class="groupheader">Function Documentation</h2>
 <a id="a6f7117ba297554f92cd9f74cb92e84db"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6f7117ba297554f92cd9f74cb92e84db">&#9670;&nbsp;</a></span>angle2rot() <span class="overload">[1/2]</span></h2>
