@@ -1,7 +1,6 @@
-
+Welcome to the KUKA-UI Wiki!
 <div class="header">
   <div class="headertitle">
-<div class="title">File List</div>  </div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock">Here is a list of all documented files with brief descriptions:</div><div class="directory">
