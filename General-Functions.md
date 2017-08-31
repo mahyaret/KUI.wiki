@@ -1,4 +1,4 @@
-<p>Header file for communicating with KUKA, trajectory generations, and geometrical transformations.  
+<p>functions.h is the header file for communicating with KUKA, trajectory generations, and geometrical transformations.  
 <a href="#details">More...</a></p>
 
 <table class="memberdecls">
