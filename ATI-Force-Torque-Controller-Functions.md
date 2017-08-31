@@ -1,5 +1,5 @@
 
-<p>functions_ati.h is the header file for communicating with ATI force/torque sensor controllers.  
+<p>functionsAti.h is the header file for communicating with ATI force/torque sensor controllers.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
