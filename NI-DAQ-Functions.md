@@ -1,6 +1,6 @@
 
 
-<p>Header file for communicating with National Instruments DAQ.  
+<p>functions_ni.h is the header file for communicating with National Instruments DAQ.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
