@@ -1,5 +1,5 @@
 
-<p>Header file for communicating with Phidgets.  
+<p>functionsPhidgets.h is the header file for communicating with Phidgets.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
