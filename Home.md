@@ -1,5 +1,5 @@
 Welcome to the KUKA-UI Wiki!
-<tr id="row_0_1_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span class="icondoc"></span><a class="el" href="get-started" target="_self">Get started!</a></td><br \><br \><br \>
+<tr id="row_0_1_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span class="icondoc"></span><a class="el" href="get-started" target="_self">Get started!</a></td><br \><br \>
 <div class="header">
   <div class="headertitle">
 </div><!--header-->
